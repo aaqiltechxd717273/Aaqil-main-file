@@ -2,7 +2,7 @@
   "name": "AAQIL-MD",
   "version": "1.4.0",
   "type": "module",
-  "description": "AAQIL MD WhatsApp Bot",
+  "description": "Aaqil WhatsApp Bot",
   "main": "index.js",
   "scripts": {
     "start": "node --expose-gc index.js",
@@ -11,14 +11,14 @@
     "restart": "pm2 restart AAQIL-MD"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "github:WhiskeySockets/Baileys",
+    "@whiskeysockets/baileys": "github:JawadCoderX/Baileys",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@vitalets/google-translate-api": "^9.2.1",
     "link-preview-js": "*",
     "adm-zip": "^0.5.16",
     "axios": "^1.6.0",
     "pm2": "^7.0.1",
-    "sharp": "latest",
+    "sharp": "^0.33.5",
     "body-parser": "^1.20.2",
     "buffer": "^6.0.3",
     "cheerio": "^1.0.0-rc.12",
@@ -50,5 +50,13 @@
     "yargs": "^17.6.0",
     "yargs-parser": "^21.1.1",
     "yt-search": "2.13.1"
+  },
+  "overrides": {
+    "wa-sticker-formatter": {
+      "sharp": "^0.33.5"
+    }
+  },
+  "engines": {
+    "node": "20.x"
   }
 }
